@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "UNDULA Demonstration Data"
+message: "If you use these demonstration datasets, please cite the paper below."
+type: dataset
+authors:
+  - family-names: Hu
+    given-names: Lei
+    email: astroleihu@gmail.com
+license: BSD-3-Clause
+version: 1.0.0
+date-released: 2026-12-14
+repository-code: "https://github.com/thomasvrussell/undula-data"
+url: "https://github.com/thomasvrussell/undula-data"
+preferred-citation:
+  type: article
+  title: "Bias-Controlled Difference Imaging for Undersampled Space-Based Observations"
+  authors:
+    - family-names: Hu
+      given-names: Lei
+    - family-names: Li
+      given-names: Xiangchong
+    - family-names: Sako
+      given-names: Masao
+    - family-names: Aldoroty
+      given-names: Lauren
+    - family-names: Zhang
+      given-names: Tianqing
+    - family-names: Zhou
+      given-names: Alan Junzhe
+    - family-names: Wang
+      given-names: Lifan
+    - family-names: Zhuang
+      given-names: Ming-Yang
+    - name: "NASA Roman Supernova Project Infrastructure Team"
+  year: 2026
