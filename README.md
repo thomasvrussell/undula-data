@@ -13,8 +13,8 @@ under the
 
 | Case | Description | Archive | Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| `roman_reference_only` | Roman WFI F106, reference-only construction (Figure 3) | `undula-example-roman_reference_only.tar.gz` | 327.9 MB (312.7 MiB) | `8579a4be1de0cc36f7064a873a5605e30f148114f97acfa56175a26d62886932` |
-| `roman_joint` | Roman WFI F106, joint construction (Figure 3) | `undula-example-roman_joint.tar.gz` | 454.5 MB (433.5 MiB) | `b49ecf27000d72b192b73baff4980ada773b9603b975b63ad35dfb9f265401ac` |
+| `roman_reference_only` | Roman WFI F106, reference-only construction (Figure 3) | `undula-example-roman_reference_only.tar.gz` | 327.9 MB (312.7 MiB) | `365888a790a154738a090681ab63e5629ecffb7bca8d2aa3ca5750951e7db953` |
+| `roman_joint` | Roman WFI F106, joint construction (Figure 3) | `undula-example-roman_joint.tar.gz` | 454.5 MB (433.5 MiB) | `d15a7abd573b9e241c14e277fbcc77377c48b1ed9849877110fda848ee423df9` |
 | `jwst_reference_only` | JWST NIRCam F090W, AT 2022aewf, reference-only construction (Figure 5) | `undula-example-jwst_reference_only.tar.gz` | 549.3 MB (523.8 MiB) | `bf2502fc9eb1a52977a91317a9942329798a62d04043265a789f0f9ebe5f5a2a` |
 | `jwst_joint` | JWST NIRCam F090W, SN 2023adto, joint construction (Figure 5) | `undula-example-jwst_joint.tar.gz` | 655.6 MB (625.3 MiB) | `184cf726767cf0d60dad1ed11793aaa73aac34692559f07d219c9f1999ea65bf` |
 

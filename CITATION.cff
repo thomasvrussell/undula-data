@@ -8,7 +8,7 @@ authors:
     email: astroleihu@gmail.com
 license: BSD-3-Clause
 version: 1.0.0
-date-released: 2026-12-14
+date-released: 2026-12-17
 repository-code: "https://github.com/thomasvrussell/undula-data"
 url: "https://github.com/thomasvrussell/undula-data"
 preferred-citation:
@@ -21,8 +21,12 @@ preferred-citation:
       given-names: Xiangchong
     - family-names: Sako
       given-names: Masao
+    - family-names: Wood-Vasey
+      given-names: W. M.
     - family-names: Aldoroty
       given-names: Lauren
+    - family-names: Scolnic
+      given-names: Daniel
     - family-names: Zhang
       given-names: Tianqing
     - family-names: Zhou
